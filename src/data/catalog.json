@@ -1,0 +1,166 @@
+{
+  "version": 3,
+  "lastUpdated": "2026-04-06",
+  "products": [
+    {
+      "id": "gg-art-001",
+      "ref": "GG-ART-001",
+      "name": "Aretes Gota Ojo Turco",
+      "description": "Elegantes aretes en forma de gota con ojo turco.",
+      "image": "/product-1.jpg",
+      "category": "aretes",
+      "collection": "América",
+      "active": true
+    },
+    {
+      "id": "gg-art-002",
+      "ref": "GG-ART-002",
+      "name": "Aretes Clásicos Ojo Turco",
+      "description": "Diseño clásico con ojo turco en tonos dorados.",
+      "image": "/product-4.jpg",
+      "category": "aretes",
+      "collection": "Europa",
+      "active": true
+    },
+    {
+      "id": "gg-anl-001",
+      "ref": "GG-ANL-001",
+      "name": "Anillo Turquesa Circular",
+      "description": "Anillo con piedra turquesa de corte circular.",
+      "image": "/product-2.jpg",
+      "category": "anillos",
+      "collection": "América",
+      "active": true
+    },
+    {
+      "id": "gg-anl-002",
+      "ref": "GG-ANL-002",
+      "name": "Anillo Ojo Único",
+      "description": "Pieza exclusiva con diseño de ojo central.",
+      "image": "/product-3.jpg",
+      "category": "anillos",
+      "collection": "Exclusivo",
+      "active": true
+    },
+    {
+      "id": "gg-anl-003",
+      "ref": "GG-ANL-003",
+      "name": "Anillo Topacio Azul",
+      "description": "Elegante anillo con topacio azul ovalado en engaste bisel sobre banda de plata pulida.",
+      "image": "/products/anillo-topacio-azul.jpg",
+      "category": "anillos",
+      "collection": "Europa",
+      "active": true
+    },
+    {
+      "id": "gg-anl-004",
+      "ref": "GG-ANL-004",
+      "name": "Anillo Filigrana Diamante",
+      "description": "Pieza ornamental con diamante central y filigranas en forma de voluta con pavé de brillantes.",
+      "image": "/products/anillo-filigrana-diamante.jpg",
+      "category": "anillos",
+      "collection": "Europa",
+      "active": true
+    },
+    {
+      "id": "gg-anl-005",
+      "ref": "GG-ANL-005",
+      "name": "Anillo Cintillo Brillantes",
+      "description": "Banda de media eternidad con dos hileras de diamantes engastados en pavé sobre plata rodiada.",
+      "image": "/products/anillo-cintillo-brillantes.jpg",
+      "category": "anillos",
+      "collection": "Exclusivo",
+      "active": true
+    },
+    {
+      "id": "gg-anl-006",
+      "ref": "GG-ANL-006",
+      "name": "Anillo Corazón Aguamarina",
+      "description": "Romántico anillo con piedra aguamarina en talla corazón rodeada por halo de brillantes.",
+      "image": "/products/anillo-corazon-aguamarina.jpg",
+      "category": "anillos",
+      "collection": "América",
+      "active": true
+    },
+    {
+      "id": "gg-anl-007",
+      "ref": "GG-ANL-007",
+      "name": "Anillo Cintillo Rosado",
+      "description": "Delicada banda de media eternidad con zafiros rosados engastados en pavé sobre plata.",
+      "image": "/products/anillo-cintillo-rosa.jpg",
+      "category": "anillos",
+      "collection": "Exclusivo",
+      "active": true
+    },
+    {
+      "id": "gg-anl-008",
+      "ref": "GG-ANL-008",
+      "name": "Anillo Corazón Abierto",
+      "description": "Diseño abierto en forma de corazón con media pavé de diamantes sobre banda crossover de plata.",
+      "image": "/products/anillo-corazon-abierto.jpg",
+      "category": "anillos",
+      "collection": "Europa",
+      "active": true
+    },
+    {
+      "id": "gg-anl-009",
+      "ref": "GG-ANL-009",
+      "name": "Anillo Onda Triple",
+      "description": "Tres diamantes engastados en ondas serpenteantes de plata pulida. Diseño fluido y orgánico.",
+      "image": "/products/anillo-onda-triple.jpg",
+      "category": "anillos",
+      "collection": "América",
+      "active": true
+    },
+    {
+      "id": "gg-anl-010",
+      "ref": "GG-ANL-010",
+      "name": "Anillo Cinco Brillantes",
+      "description": "Banda clásica con cinco diamantes graduados en engaste flush sobre plata martillada.",
+      "image": "/products/anillo-cinco-brillantes.jpg",
+      "category": "anillos",
+      "collection": "Exclusivo",
+      "active": true
+    },
+    {
+      "id": "gg-anl-011",
+      "ref": "GG-ANL-011",
+      "name": "Anillo Princesa Pavé",
+      "description": "Solitario con diamante talla princesa en bisel cuadrado, banda con pavé lateral de brillantes.",
+      "image": "/products/anillo-princesa-pave.jpg",
+      "category": "anillos",
+      "collection": "Europa",
+      "active": true
+    },
+    {
+      "id": "gg-anl-012",
+      "ref": "GG-ANL-012",
+      "name": "Anillo Solitario Trenzado",
+      "description": "Solitario brillante central sobre banda con brazos trenzados en plata rodiada.",
+      "image": "/products/anillo-solitario-trenzado.jpg",
+      "category": "anillos",
+      "collection": "América",
+      "active": true
+    },
+    {
+      "id": "gg-anl-013",
+      "ref": "GG-ANL-013",
+      "name": "Anillo Baguette Rosado",
+      "description": "Piedra baguette rosa en engaste tensión sobre banda doble de plata. Diseño minimalista y moderno.",
+      "image": "/products/anillo-baguette-rosa.jpg",
+      "category": "anillos",
+      "collection": "Europa",
+      "active": true
+    },
+    {
+      "id": "gg-anl-014",
+      "ref": "GG-ANL-014",
+      "name": "Anillo Solitario Envolvente",
+      "description": "Solitario en engaste bisel con banda bypass asimétrica de plata pulida. Elegancia contemporánea.",
+      "image": "/products/anillo-solitario-envolvente.jpg",
+      "category": "anillos",
+      "collection": "Exclusivo",
+      "active": true
+    }
+  ]
+}
